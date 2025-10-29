@@ -1,0 +1,4 @@
+repository "andreemeilioc_tugas_1_001/andreemeilioc_tugas_1_001@18968335635200@cloud"
+  path "/"
+    br "/main"
+    co "/main"

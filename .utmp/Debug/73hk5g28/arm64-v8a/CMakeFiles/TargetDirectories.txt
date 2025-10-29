@@ -1,0 +1,5 @@
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/andreemeilioc_tugas_1_001/.utmp/Debug/73hk5g28/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/andreemeilioc_tugas_1_001/.utmp/Debug/73hk5g28/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/andreemeilioc_tugas_1_001/.utmp/Debug/73hk5g28/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/andreemeilioc_tugas_1_001/.utmp/Debug/73hk5g28/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/andreemeilioc_tugas_1_001/.utmp/Debug/73hk5g28/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
