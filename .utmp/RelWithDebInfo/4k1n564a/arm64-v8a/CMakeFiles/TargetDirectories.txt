@@ -1,0 +1,5 @@
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/.utmp/RelWithDebInfo/4k1n564a/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/.utmp/RelWithDebInfo/4k1n564a/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/.utmp/RelWithDebInfo/4k1n564a/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/.utmp/RelWithDebInfo/4k1n564a/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/.utmp/RelWithDebInfo/4k1n564a/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

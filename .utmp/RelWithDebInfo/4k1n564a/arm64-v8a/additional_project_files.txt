@@ -1,0 +1,17 @@
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/GAToUnityCallbacks.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroEnd.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroHeaderBegin.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroSourceBegin.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAApplication.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAConfiguration.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGADebug.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAEvents.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAInput.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboard.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboardCallbacks.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGATypes.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAVersion.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGACallbacks.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAConfigurationCallbacks.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAKeyEventCallbacks.h
+/home/andreemeilioc/Documents/Kuliah/SemesterLima/AugmentedVirtualReality/Tugas/uts/andreemeilioc_uts_moodfilter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAMotionEventCallbacks.h
