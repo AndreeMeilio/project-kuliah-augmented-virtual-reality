@@ -57,6 +57,7 @@
     <Compile Include="Assets/VRTemplateAssets/Scripts/BooleanToggleVisualsController.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/ToggleVisibility.cs" />
     <Compile Include="Assets/VRTemplateAssets/Scripts/RayAttachModifier.cs" />
+    <Compile Include="Assets/Scripts/InfoPanelFaceCamera.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Conditions/OnButtonPress.cs" />
     <Compile Include="Assets/VRTemplateAssets/Scripts/XRPokeFollowAffordanceFill.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/SpawnPooledObjects.cs" />
@@ -116,7 +117,9 @@
     <Compile Include="Assets/_Course Library/Scripts/Conditions/OnTilt.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/SpawnFromList.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/TranslateObject.cs" />
+    <Compile Include="Assets/Scripts/GrabInfoPanel.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/ToggleRay.cs" />
+    <Compile Include="Assets/Scripts/SnapBackOnRelease.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/ConvertValueToHue.cs" />
     <Compile Include="Assets/VRTemplateAssets/Scripts/AnchorVisuals.cs" />
     <Compile Include="Assets/_Course Library/Scripts/Actions/RemoveObjectsWithTag.cs" />
